@@ -1,24 +1,18 @@
-//
-//  ContentView.swift
-//  module3Lesson3BindingForEachHomework
-//
-//  Created by Максим Минаков on 30.01.2026.
-//
-
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        ScrollView {
+            VStack(alignment: .leading, spacing: 24) {
+                HeaderView()
+                DailyContentView()
+                TypesTrainingView()
+                PopularWorkoutPlansView()
+                
+                Spacer(minLength: 40)
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .padding(.horizontal, 16)
         }
-        .padding()
     }
-}
-
-#Preview {
-    ContentView()
 }

@@ -7,12 +7,25 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		858DF0222F2D43D000345D79 /* module3Lesson3BindingForEachHomework.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = module3Lesson3BindingForEachHomework.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		858DF0222F2D43D000345D79 /* module3Lesson3BindingForEachHomework.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = module3Lesson3BindingForEachHomework.app; path = "/Users/application/learnErrorNullScholl/SwiftUI/module3Lesson3BindingForEachHomework/build/Debug-iphoneos/module3Lesson3BindingForEachHomework.app"; sourceTree = "<absolute>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		858DF0362F2DFC4E00345D79 /* Exceptions for "module3Lesson3BindingForEachHomework" folder in "module3Lesson3BindingForEachHomework" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 858DF0212F2D43D000345D79 /* module3Lesson3BindingForEachHomework */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		858DF0242F2D43D000345D79 /* module3Lesson3BindingForEachHomework */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				858DF0362F2DFC4E00345D79 /* Exceptions for "module3Lesson3BindingForEachHomework" folder in "module3Lesson3BindingForEachHomework" target */,
+			);
 			path = module3Lesson3BindingForEachHomework;
 			sourceTree = "<group>";
 		};
@@ -33,16 +46,7 @@
 			isa = PBXGroup;
 			children = (
 				858DF0242F2D43D000345D79 /* module3Lesson3BindingForEachHomework */,
-				858DF0232F2D43D000345D79 /* Products */,
 			);
-			sourceTree = "<group>";
-		};
-		858DF0232F2D43D000345D79 /* Products */ = {
-			isa = PBXGroup;
-			children = (
-				858DF0222F2D43D000345D79 /* module3Lesson3BindingForEachHomework.app */,
-			);
-			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -95,7 +99,7 @@
 			mainGroup = 858DF0192F2D43D000345D79;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 858DF0232F2D43D000345D79 /* Products */;
+			productRefGroup = 858DF0192F2D43D000345D79;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -256,6 +260,7 @@
 				DEVELOPMENT_TEAM = XM32JTXJC3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = module3Lesson3BindingForEachHomework/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -288,6 +293,7 @@
 				DEVELOPMENT_TEAM = XM32JTXJC3;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = module3Lesson3BindingForEachHomework/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
